@@ -1,0 +1,81 @@
+[
+    {
+        "id": "ADM001",
+        "name": "System Admin",
+        "email": "admin@clms.edu",
+        "password": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+        "role": "Administrator"
+    },
+    {
+        "id": "FAC001",
+        "name": "Dr Garima Anand",
+        "email": "garima.anand@christuniversity.in",
+        "password": "f7fdf3ac104b455ae0f11f2b511d110a8d3816e35a030bd7737f87408e32bfc0",
+        "role": "Faculty",
+        "department": "SOS",
+        "courses": []
+    },
+    {
+        "id": "FAC002",
+        "name": "Dr Manjula Shanbhog",
+        "email": "manjula.shanbhog@christuniversity.im",
+        "password": "98846f85b3cbcf076243d8d65714c16c5755e8046b505490b0fb4912158ff2d9",
+        "role": "Faculty",
+        "department": "Sciences",
+        "courses": []
+    },
+    {
+        "id": "FAC003",
+        "name": "Dr Anchal Tandon",
+        "email": "anchal.tandon@christuniversity.in",
+        "password": "0d8e42ac60b963f333f0fcc139b9cee81f432cb4c21f75e0f8e1d427d9cb5209",
+        "role": "Faculty",
+        "department": "Psychology",
+        "courses": []
+    },
+    {
+        "id": "STU001",
+        "name": "Snehankur Mondal",
+        "email": "snehankur.mondal@mca.chirstuniversity.in",
+        "password": "6c124494d5380777ba9bbb797d1938845748af331b2e3e28dbf6ea33e003723d",
+        "role": "Student",
+        "program": "MCA",
+        "courses": []
+    },
+    {
+        "id": "STU002",
+        "name": "Akash Singh",
+        "email": "akash.singh@mca.christuniversity.in",
+        "password": "a6eac1a0ae42d3e466b45dd4610e18decdb339b59bda075853ae0229fd4edc35",
+        "role": "Student",
+        "program": "MCA",
+        "courses": []
+    },
+    {
+        "id": "STU003",
+        "name": "Maitreyee Bhattarjee",
+        "email": "maitreyee.bhattarjee@msc.calcuttauniversity.in",
+        "password": "1b48b2d243226239d5b53516f4750ac419ba61a3e4fe6c738d9201a0c9ee683a",
+        "role": "Student",
+        "program": "M.Sc",
+        "courses": []
+    },
+    {
+        "id": "STU004",
+        "name": "Isika Singh",
+        "email": "ishika.singh@btech.lucknowuniversity.in",
+        "password": "068b538ba55c688e958bbe165f39e6c633e26bbbb06217af213d9192480904b9",
+        "role": "Student",
+        "program": "B-Tech",
+        "courses": []
+    },
+    {
+        "id": "STU005",
+        "name": "Sounak Mitra",
+        "email": "sounak.mitra@mpharm.walesuniversity.in",
+        "password": "bae2701a44dcfbf9caa6f4fa762aff87bbb64919a4aba5449ffad8d1dae4ad8f",
+        "role": "Student",
+        "program": "M Pharm",
+        "courses": []
+    }
+]

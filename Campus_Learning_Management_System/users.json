@@ -1,0 +1,22 @@
+[
+    {
+        "user_id": "ADM001",
+        "name": "System Administrator",
+        "email": "admin@clms.edu",
+        "password_hash": "1234567890",
+        "active": true,
+        "role": "Administrator",
+        "access_level": "Full"
+    },
+    {
+        "user_id": "STU001",
+        "name": "Snehankur Mondal",
+        "email": "snehankur15@gmail.com",
+        "password_hash": "8be0b7686bdb94ac47f250bc60f676ff$9d7c27290a4d3d56c824b494fda2a665db78db31941d13202959b8a82aa32460",
+        "active": true,
+        "role": "Student",
+        "program": "MCA",
+        "semester": 2,
+        "enrolled_courses": []
+    }
+]
